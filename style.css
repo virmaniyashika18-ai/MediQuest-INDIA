@@ -1,0 +1,156 @@
+/* ===================================
+   GENERAL STYLES (applies to all screens)
+   =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #111111;
+    color: #eeeeee;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===================================
+   HEADER AND NAVIGATION (desktop first)
+   =================================== */
+.site-header {
+    background-color: #000000;
+    border-bottom: 3px solid #e10600;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fest-name {
+    font-size: 30px;
+    letter-spacing: 3px;
+    color: white;
+}
+
+/* the word VERSE is shown in red */
+.highlight {
+    color: #e10600;
+}
+
+/* Desktop: links in a single row */
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link {
+    color: #cccccc;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 8px 12px;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover {
+    color: white;
+    border-bottom: 2px solid #e10600;
+}
+
+/* ===================================
+   WELCOME SECTION
+   =================================== */
+.welcome-section {
+    background: linear-gradient(135deg, #000000, #3a0000 60%, #e10600);
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.welcome-tag {
+    color: #ff4d4d;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.welcome-heading {
+    font-size: 52px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.welcome-text {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 35px auto;
+    color: #dddddd;
+}
+
+/* ===================================
+   BUTTONS
+   =================================== */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.register-btn {
+    background-color: #e10600;
+    color: white;
+}
+
+.register-btn:hover {
+    background-color: white;
+    color: #e10600;
+}
+
+.details-btn {
+    background-color: transparent;
+    color: #e10600;
+    border: 2px solid #e10600;
+    text-align: center;
+}
+
+.details-btn:hover {
+    background-color: #e10600;
+    color: white;
+}
+
+/* ===================================
+   EVENT CARDS
+   =================================== */
+.events-section {
+    padding: 70px 50px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 45px;
+}
+
+/* Desktop: 3 columns */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.event-card {
+    background-color: #1c1c1c;
+    border-top: 4px solid #e10600;
